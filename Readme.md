@@ -1,4 +1,6 @@
 # dLAN® 1200+ / dLAN® 1200+ WiFi ac
+<!-- ressl-badges -->
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-ffdd00?logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/ressl)
 
 This is an unofficial archive of firmware, software, and manuals for the dLAN PLC 1200+ WiFi ac devices.
 
