@@ -11,3 +11,11 @@ dLAN is a former product line from devolo that uses Powerline technology to tran
 https://www.touslesdrivers.com/index.php?v_page=12&v_code=1022
 https://www.devolo.global/support/download/download/dlanr-1200
 https://www.devolo.global/support/download/download/dlanr-1200-wifi-ac
+
+---
+
+<!-- ressl-footer -->
+**Robert Ressl** · [ressl.ch](https://ressl.ch) · [@ressl](https://github.com/ressl)
+
+If this project is useful to you, consider supporting development: [Buy Me a Coffee](https://buymeacoffee.com/ressl).
+
